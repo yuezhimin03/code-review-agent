@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.code-review-backups/
+dist/
+build/
+*.egg-info/
+report.md
+report.html

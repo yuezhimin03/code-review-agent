@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-review-agent"
+version = "0.1.0"
+description = "Static + LLM code review agent with self-healing fixes and sandbox-verified rollback"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+code-review-agent = "code_review_agent.cli:main"
+
+[tool.setuptools]
+packages = ["code_review_agent"]
